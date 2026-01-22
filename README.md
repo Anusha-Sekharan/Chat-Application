@@ -42,5 +42,35 @@ The application is suitable for **academic submissions, demos, and portfolio sho
 
 ---
 
-## 🧠 System Architecture
+
+- Each client establishes a persistent WebSocket connection
+- Messages are processed asynchronously using a thread pool
+- Messages are broadcast to all connected clients safely
+
+---
+
+## 🧵 Multithreading Implementation
+
+- Uses `ExecutorService` with a fixed thread pool
+- Each incoming message is processed in a separate thread
+- Prevents blocking of other users
+- Thread-safe collections (`CopyOnWriteArraySet`) ensure safe concurrent access
+
+---
+
+## 🎨 UI/UX Design Principles
+
+- Minimal and clutter-free interface
+- Rounded chat bubbles for readability
+- Soft color palette for reduced eye strain
+- Fixed input bar at the bottom
+- Clear visual hierarchy
+- Responsive layout for different screen sizes
+- Smooth message rendering for better user experience
+
+---
+
+
+
+
 
